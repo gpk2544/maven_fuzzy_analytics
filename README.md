@@ -292,7 +292,19 @@ Open `Excel_Project_E-Commerce.xlsb` using Microsoft Excel.
 Navigate through the four dashboards and supporting analytical worksheets to explore the analysis.
 
 ---
+## 📚 Dataset & Data Sources
 
+**Dataset:** Maven Fuzzy Factory (Toy Store E-Commerce Database)
+
+**Source:** Maven Analytics Data Playground
+
+**Dataset Link:** [Toy Store E-Commerce Database](https://mavenanalytics.io/data-playground/toy-store-e-commerce-database)
+
+The dataset contains related e-commerce tables covering website sessions, pageviews, orders, products, order items, and refunds. It provides data for analysing customer acquisition, website conversion, marketing performance, product sales, and profitability.
+
+**Analysis Period:** March 2012 – March 2015.
+
+---
 ## 👨‍💻 Project Information
 
 | Detail | Description |
