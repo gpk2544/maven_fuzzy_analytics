@@ -12,6 +12,20 @@ The project follows a structured data analytics workflow involving **data cleani
 
 The final workbook contains four interactive dashboards supported by analytical worksheets and structured data tables.
 
+## 📸 Dashboard Preview
+
+### DB1 – Executive Summary
+![Executive Summary](images/db1.png)
+
+### DB2 – Website Performance
+![Website Performance](images/db2.png)
+
+### DB3 – Marketing Acquisition
+![Marketing Acquisition](images/db3.png)
+
+### DB4 – Product Analysis
+![Product Analysis](images/db4.png)
+
 ---
 
 ## 🔗 GitHub Repository
@@ -27,10 +41,14 @@ The Excel workbook is hosted using Git Large File Storage (Git LFS) because of i
 ```text
 Maven_Fuzzy_Analytics/
 │
+├── images/
+│   ├── db1.png
+│   ├── db2.png
+│   ├── db3.png
+│   └── db4.png
+│
 ├── Excel_Project_E-Commerce.xlsb
-│
 ├── .gitattributes
-│
 └── README.md
 ```
 
@@ -282,99 +300,6 @@ The following KPIs are calculated and presented in the workbook.
 | Net Profit | $1,130,800.81 |
 | Gross Margin | 63% |
 
-## 🔍 Key Business Insights
-
-### 1. Device Performance
-
-Desktop traffic accounts for 69.16% of website sessions and 86.05% of orders.
-
-| Metric | Desktop | Mobile |
-|---|---:|---:|
-| Sessions | 69.16% | 30.84% |
-| Orders | 86.05% | 13.95% |
-| Conversion Rate | 8.50% | 3.09% |
-
-Desktop visitors demonstrate a considerably higher conversion rate than mobile visitors.
-
-**Business Implication:** Improving the mobile purchasing experience could provide an opportunity to increase conversions.
-
-### 2. Marketing Channel Performance
-
-Paid Search Non-Brand generates the largest volume of sessions and revenue among the listed acquisition channels.
-
-| Marketing Channel | Sessions | Orders | Revenue |
-|---|---:|---:|---:|
-| Paid Search Brand | 41,243 | 3,212 | $194,839.70 |
-| Paid Search Non-Brand | 337,615 | 22,640 | $1,349,977.69 |
-| Socialbook | 10,685 | 343 | $22,259.93 |
-| Direct / Unattributed | 83,328 | 6,118 | $371,433.03 |
-
-Paid Search Brand has a conversion rate of 7.79%, while Paid Search Non-Brand has a conversion rate of 6.71%.
-
-**Business Implication:** Marketing performance should be evaluated using both acquisition volume and conversion efficiency rather than traffic volume alone.
-
-### 3. Conversion Funnel
-
-The website records 472,871 landing sessions, of which 32,313 eventually result in completed orders.
-
-The largest absolute customer drop-off occurs between the Landing and Products stages.
-
-The analysis also tracks conversion between each consecutive stage to identify potential friction in the purchasing journey.
-
-**Business Implication:** Identifying stages with significant customer drop-offs can help prioritize website optimization opportunities.
-
-### 4. Customer Retention
-
-The workbook distinguishes between new and returning customers.
-
-| Customer Type | Sessions | Orders | Conversion Rate |
-|---|---:|---:|---:|
-| New | 394,318 | 26,164 | 6.64% |
-| Returning | 78,553 | 6,149 | 7.83% |
-
-Returning visitors demonstrate a higher conversion rate than new visitors.
-
-**Business Implication:** Retention initiatives and repeat-customer engagement may help improve overall conversion performance.
-
-### 5. Product Performance
-
-The four products analysed are:
-
-- The Original Mr. Fuzzy
-- The Forever Love Bear
-- The Birthday Sugar Panda
-- The Hudson River Mini Bear
-
-The Original Mr. Fuzzy contributes the largest share of product revenue.
-
-The workbook also examines product-level profit, margins, refunds and primary versus cross-sell relationships.
-
-**Business Implication:** Understanding product-level revenue and profitability can help identify high-performing products and opportunities for cross-selling.
-
-## 📊 Dashboards & Visualizations
-
-The workbook contains four main interactive dashboard views.
-
-| Dashboard | Focus | Description |
-|---|---|---|
-| DB1 | Executive Summary | Overall business performance and KPIs |
-| DB2 | Website Performance | Traffic, engagement, conversion and customer behaviour |
-| DB3 | Marketing Acquisition | Acquisition channels, campaigns and marketing performance |
-| DB4 | Product Analysis | Product revenue, profitability and cross-selling |
-
-### Supporting Analytical Worksheets
-
-The dashboards are supported by additional analytical worksheets:
-
-- D1
-- D2
-- D3
-- D4
-- Bounce Rate
-- Marketing Analysis
-- A/B Testing
-
-These worksheets contain supporting calculations and summarized data used throughout the dashboards.
 
 ## 💡 Skills Demonstrated
 
